@@ -270,6 +270,13 @@ export default function SewerCameraPage() {
                   clogged, broken or displaced. This work is also called a CCTV
                   sewer inspection.
                 </p>
+                <p>
+                  Leak under a slab? Pair the camera with a{" "}
+                  <Link href="/services/void-detection" className={linkClass}>
+                    GPR void scan
+                  </Link>
+                  .
+                </p>
               </Prose>
             </MediaSplit>
           </div>

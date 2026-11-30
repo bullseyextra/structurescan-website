@@ -372,6 +372,11 @@ export default function ConcreteScanningCostPage() {
               can promise to find everything, which is why good drawings and
               site information help.
             </p>
+            <p>
+              Void surveys under slabs are estimated case by case. See{" "}
+              <TextLink href="/services/void-detection">void detection</TextLink>
+              .
+            </p>
           </Prose>
 
           <Heading className="mt-12 text-3xl text-ink sm:text-4xl">

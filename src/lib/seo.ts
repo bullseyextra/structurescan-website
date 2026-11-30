@@ -90,7 +90,7 @@ export const pageSeo = {
   home: {
     title: "Structure Scan | Concrete Scanning & GPR in Winnipeg",
     description:
-      `Family-owned damage prevention in Winnipeg: concrete scanning (GPR), utility locating, locate management, thermography, and sewer camera inspections across ${serviceAreaPhrase}.`,
+      `Family-owned damage prevention in Winnipeg: concrete scanning (GPR), void detection, utility locating, locate management, thermography, and sewer camera inspections across ${serviceAreaPhrase}.`,
     path: "/",
     image: defaultOgImage,
     absoluteTitle: true,
@@ -98,11 +98,24 @@ export const pageSeo = {
   services: {
     title: "Damage prevention services in Manitoba",
     description:
-      "Advanced GPR, concrete scanning, utility locating, locate management, thermography, and sewer camera inspections from Structure Scan Inc. in Winnipeg.",
+      "Advanced GPR, void detection, concrete scanning, utility locating, locate management, thermography, and sewer camera inspections from Structure Scan Inc. in Winnipeg.",
     path: "/services",
     image: {
       url: media.warehouseGrid,
       alt: "Warehouse concrete floor marked with a white scan grid before ground penetrating radar work",
+    },
+  },
+  voidDetection: {
+    title: "GPR Void Detection Under Concrete Slabs | Structure Scan",
+    description:
+      "GPR scans that locate voids under concrete slabs, marked in paint or AR the same day, plus a written report. Watermain leaks, settling, slab lifting.",
+    path: "/services/void-detection",
+    absoluteTitle: true,
+    image: {
+      url: media.voidOutline,
+      alt: "Void outline painted in pink on a concrete floor after a GPR scan, with VOID written inside the outline",
+      width: 1200,
+      height: 810,
     },
   },
   advancedGpr: {

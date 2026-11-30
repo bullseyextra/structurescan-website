@@ -125,7 +125,16 @@ export default function ConcreteScanningPage() {
                 key={item}
                 className="rounded-2xl border-l-4 border-brand bg-cream px-4 py-3 font-semibold"
               >
-                {item}
+                {item === "Voids" ? (
+                  <Link
+                    href="/services/void-detection"
+                    className="text-brand underline decoration-brand/40 underline-offset-2 hover:text-brand-dark"
+                  >
+                    Voids
+                  </Link>
+                ) : (
+                  item
+                )}
               </li>
             ))}
           </ul>
@@ -174,7 +183,19 @@ export default function ConcreteScanningPage() {
               },
               {
                 title: "Find voids",
-                body: "The contrast between air and concrete helps locate voids beneath asphalt and pavement, and check substrate displacement, without opening the slab.",
+                body: (
+                  <>
+                    Air and water gaps under a slab show up as strong
+                    reflections. We outline them on the floor or in AR. See{" "}
+                    <Link
+                      href="/services/void-detection"
+                      className="font-semibold text-brand underline decoration-brand/40 underline-offset-2 hover:text-brand-dark"
+                    >
+                      void detection under concrete slabs
+                    </Link>
+                    .
+                  </>
+                ),
               },
               {
                 title: "2D and 3D imaging",
@@ -344,7 +365,14 @@ export default function ConcreteScanningPage() {
                 {
                   src: media.voids,
                   alt: "Void detection markings on a scanned surface",
-                  caption: "Void detection",
+                  caption: (
+                    <Link
+                      href="/services/void-detection"
+                      className="font-semibold text-brand underline decoration-brand/40 underline-offset-2 hover:text-brand-dark"
+                    >
+                      Void detection
+                    </Link>
+                  ),
                 },
                 {
                   src: media.structural,

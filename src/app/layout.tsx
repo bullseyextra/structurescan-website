@@ -40,6 +40,8 @@ export const metadata: Metadata = {
     "ground penetrating radar",
     "GPR Winnipeg",
     "concrete scanning",
+    "void detection",
+    "GPR void detection",
     "utility locating Manitoba",
     "locate management",
     "thermography",

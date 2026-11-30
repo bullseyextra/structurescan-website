@@ -53,7 +53,7 @@ export default function HomePage() {
         <Container>
           <Eyebrow>Services</Eyebrow>
           <Heading className="mt-3 max-w-3xl text-4xl sm:text-5xl">
-            Six ways we keep you out of trouble underground
+            Seven ways we keep you out of trouble underground
           </Heading>
           <Prose>
             <p className="mt-4 max-w-3xl">
