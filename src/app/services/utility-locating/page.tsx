@@ -249,7 +249,11 @@ export default function UtilityLocatingPage() {
               sewer and telecom services with paint and flags, explain the
               marks to your crew, send a jobsheet the same day, and, when you
               need a record, produce submeter GNSS maps in digital and printed
-              form.
+              form. See{" "}
+              <TextLink href="/utility-codes-colours">
+                what the paint colours and codes mean
+              </TextLink>
+              .
             </p>
             <p>
               <strong className="font-semibold text-ink">
@@ -501,7 +505,12 @@ export default function UtilityLocatingPage() {
             <p className="mt-5">
               Homeowners need a Click Before You Dig MB ticket too, and it will
               not mark your own lines, such as garage power or sprinklers. We
-              locate those before a fence, deck, pool or landscaping dig. Call{" "}
+              locate those before a fence, deck, pool or landscaping dig and
+              mark them using the{" "}
+              <TextLink href="/utility-codes-colours">
+                utility marking colours
+              </TextLink>
+              . Call{" "}
               <PhoneLink display={phone} tel={site.phoneTel} /> to book.
             </p>
             <p>
