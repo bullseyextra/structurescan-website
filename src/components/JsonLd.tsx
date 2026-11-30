@@ -71,6 +71,7 @@ export function JsonLd() {
         knowsAbout: [
           "Ground penetrating radar",
           "Concrete scanning",
+          "Void detection under concrete slabs",
           "Utility locating",
           "Locate management",
           "Thermographic imaging",
@@ -317,6 +318,119 @@ export function UtilityColoursJsonLd({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }}
+      />
+    </>
+  );
+}
+
+export function VoidDetectionJsonLd({
+  faqs,
+}: {
+  faqs: readonly FaqItem[];
+}) {
+  const url = `${site.url}/services/void-detection`;
+  const service = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "GPR void detection under concrete slabs",
+    serviceType: "Void detection under concrete slabs (GPR)",
+    description:
+      "GPR scans that locate voids under concrete slabs, marked in paint or AR the same day, plus a written report. Watermain leaks, settling, slab lifting.",
+    url,
+    provider: { "@id": `${site.url}/#business` },
+    areaServed: [
+      "Manitoba",
+      "Saskatchewan",
+      "Ontario",
+      "Nunavut",
+      "Northwest Territories",
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Void detection services",
+      itemListElement: [
+        {
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: "Slab void scan" },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "GPR and sewer camera visit",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Core-hole visual inspection",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: "Pre-lift scan" },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Outdoor and pavement void scan",
+          },
+        },
+      ],
+    },
+  };
+  const faqPage = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+  const breadcrumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${site.url}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Services",
+        item: `${site.url}/services`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Void Detection",
+        item: url,
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }}
       />
     </>
   );

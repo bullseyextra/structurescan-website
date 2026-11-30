@@ -526,8 +526,10 @@ export default function AdvancedGprPage() {
             </p>
             <p>
               On large slabs-on-grade, such as warehouses and plants, we map
-              embedded conduits, voids, slab thickness changes and thickened
-              pads, and confirm drain lines with a camera. For scan-and-mark
+              embedded conduits,{" "}
+              <TextLink href="/services/void-detection">voids</TextLink>, slab
+              thickness changes and thickened pads, and confirm drain lines
+              with a camera. For scan-and-mark
               work before a single cut or core, see{" "}
               <TextLink href="/services/concrete-scanning">
                 concrete scanning

@@ -21,7 +21,7 @@ export default function ServicesPage() {
     <>
       <PageHero
         eyebrow="All services"
-        title="Six ways to see what’s below"
+        title="Seven ways to see what’s below"
         lead={
           <>
             <Link
@@ -29,6 +29,13 @@ export default function ServicesPage() {
               className="font-semibold text-white underline decoration-white/50 underline-offset-2"
             >
               Advanced GPR
+            </Link>
+            ,{" "}
+            <Link
+              href="/services/void-detection"
+              className="font-semibold text-white underline decoration-white/50 underline-offset-2"
+            >
+              void detection
             </Link>
             , concrete scanning, utility locating, locate management,
             thermographic imaging, and{" "}

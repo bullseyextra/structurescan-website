@@ -150,11 +150,22 @@ export function ContactForm() {
             className="mt-2 w-full rounded-2xl border border-line bg-paper px-3 py-3 text-base"
           >
             <option value="">Select a service</option>
-            {services.map((service) => (
-              <option key={service.slug} value={service.name}>
-                {service.cardTitle}
-              </option>
-            ))}
+            {services.map((service) => {
+              const label =
+                service.slug === "void-detection"
+                  ? "Void detection (under slab)"
+                  : service.cardTitle;
+              return (
+                <option
+                  key={service.slug}
+                  value={
+                    service.slug === "void-detection" ? label : service.name
+                  }
+                >
+                  {label}
+                </option>
+              );
+            })}
             <option value="Not sure / multiple">Not sure / multiple</option>
           </select>
         </div>

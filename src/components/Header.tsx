@@ -14,6 +14,7 @@ const aboutLinks = [
 const estimateCtaPaths = new Set([
   "/services/sewer-camera",
   "/services/advanced-gpr",
+  "/services/void-detection",
   "/utility-codes-colours",
 ]);
 

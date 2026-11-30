@@ -67,7 +67,7 @@ export function SplitHero({
 export function ServiceRibbon() {
   return (
     <div className="border-y border-line bg-cream">
-      <Container className="flex gap-2 overflow-x-auto py-3 md:grid md:grid-cols-3 md:overflow-visible md:py-1 lg:grid-cols-6">
+      <Container className="flex gap-2 overflow-x-auto py-3 md:grid md:grid-cols-4 md:overflow-visible md:py-1 xl:grid-cols-7">
         {services.map((service) => (
           <Link
             key={service.slug}
@@ -186,7 +186,11 @@ export function ProofGallery({
   items,
   columns = 3,
 }: {
-  items: readonly { src: string; alt: string; caption?: string }[];
+  items: readonly {
+    src: string;
+    alt: string;
+    caption?: React.ReactNode;
+  }[];
   columns?: 2 | 3;
 }) {
   return (

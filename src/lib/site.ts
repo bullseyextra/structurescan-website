@@ -23,7 +23,7 @@ export const site = {
   url: "https://www.structurescan.ca",
   tagline: "Canada's Leader in Damage Prevention Services",
   promise: "Dig and drill with confidence.",
-  description: `Family-owned damage prevention specialists in Winnipeg. Concrete scanning, utility locating, locate management, thermography, and sewer camera inspections across ${serviceAreaPhrase}.`,
+  description: `Family-owned damage prevention specialists in Winnipeg. Concrete scanning, void detection, utility locating, locate management, thermography, and sewer camera inspections across ${serviceAreaPhrase}.`,
   founded: 1999,
   founder: "Tony Brunette",
   phoneDisplay: "1-204-777-6590",
@@ -86,6 +86,7 @@ export const media = {
   markedSlab: "/media/field/marked-slab.jpg",
   gpr3d: "/media/field/gpr-3d.jpg",
   advancedGprDeck: "/media/advanced-gpr/gpr-ar-overlay-asphalt-deck.jpg",
+  voidOutline: "/media/void-detection/slab-void-outline-pink-paint.jpg",
 } as const;
 
 export const services = [
@@ -106,6 +107,24 @@ export const services = [
     heroImage: media.advancedGprDeck,
     imageAlt:
       "Augmented-reality overlay of GPR scan data on an asphalt-surfaced bridge deck, with coloured reflection bands across the lanes",
+  },
+  {
+    slug: "void-detection",
+    href: "/services/void-detection",
+    name: "Void detection",
+    shortName: "Void detection",
+    navLabel: "Void detection",
+    cardTitle: "Void detection",
+    summary:
+      "Voids and washouts under slabs, marked on the floor or in AR",
+    heroEyebrow: "Void detection",
+    heroTitle: "Locate and mark voids under concrete slabs",
+    heroLead:
+      "Structure Scan uses ground penetrating radar (GPR) to locate voids and washouts under concrete slabs in Winnipeg and beyond. It's most often needed after a watermain or plumbing leak. We mark them on the floor in pink or white paint, or show them in AR with no marks. You get a same-day jobsheet, a written GPR void investigation report in about a week, and optional camera inspection through core holes.",
+    image: media.voidOutline,
+    heroImage: media.voidOutline,
+    imageAlt:
+      "Void outline painted in pink on a concrete floor after a GPR scan, with VOID written inside the outline",
   },
   {
     slug: "concrete-scanning",
