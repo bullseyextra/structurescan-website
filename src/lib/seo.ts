@@ -196,9 +196,9 @@ export const pageSeo = {
     },
   },
   utilityCodesColours: {
-    title: "Utility Locate Colours and Codes in Manitoba | Structure Scan",
+    title: "Utility Locate Color Codes in Canada | Structure Scan",
     description:
-      "What each paint and flag colour means on a utility locate in Manitoba: red, yellow, orange, blue, green, purple, pink and white.",
+      "Red is electric, yellow gas, orange communications, blue water, green sewer, purple reclaimed water, pink survey, white the planned dig. Chart and FAQ.",
     path: "/utility-codes-colours",
     absoluteTitle: true,
     image: {

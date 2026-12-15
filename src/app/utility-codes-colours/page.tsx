@@ -69,6 +69,50 @@ const colours = [
   },
 ] as const;
 
+const canadaLocateChart = [
+  {
+    name: "Red",
+    hex: "#d7261e",
+    detail: "means electric power lines, cables, conduit and lighting cables.",
+  },
+  {
+    name: "Yellow",
+    hex: "#ffd60a",
+    detail: "means gas, oil, steam, petroleum or other gaseous materials.",
+  },
+  {
+    name: "Orange",
+    hex: "#ff7a00",
+    detail: "means communications, alarm or signal lines, cables or conduit.",
+  },
+  {
+    name: "Blue",
+    hex: "#0a5bd3",
+    detail: "means potable (drinking) water.",
+  },
+  {
+    name: "Green",
+    hex: "#1b9a3c",
+    detail: "means sewers and drain lines, sanitary and storm.",
+  },
+  {
+    name: "Purple",
+    hex: "#7a2bbf",
+    detail: "means reclaimed water, irrigation and slurry lines.",
+  },
+  {
+    name: "Pink",
+    hex: "#ff5fa8",
+    detail: "means temporary survey markings, not a buried utility.",
+  },
+  {
+    name: "White",
+    hex: "#ffffff",
+    detail:
+      "means the proposed excavation, marked by the excavator before the locate.",
+  },
+] as const;
+
 const sources = [
   {
     href: "https://www.apwa.org/wp-content/uploads/Uniform-Color-Code-1.pdf",
@@ -320,6 +364,34 @@ export default function UtilityCodesColoursPage() {
             ]}
           />
           <Heading className="mt-8 text-3xl text-ink sm:text-4xl">
+            Utility locate colour (color) code used in Canada
+          </Heading>
+          <ul className="mt-6 divide-y divide-line overflow-hidden rounded-3xl border border-line bg-cream">
+            {canadaLocateChart.map((item) => (
+              <li key={item.name} className="flex items-start gap-3 px-4 py-3.5">
+                <span className="mt-0.5">
+                  <ColourChip hex={item.hex} />
+                </span>
+                <p className="leading-relaxed text-muted">
+                  <span className="font-display text-xl font-bold text-ink">
+                    {item.name}
+                  </span>{" "}
+                  {item.detail}
+                </p>
+              </li>
+            ))}
+          </ul>
+          <Prose>
+            <p className="mt-5">
+              Paint, flags and stakes use the same colours. The marks show
+              where a line runs, not how deep it is.
+            </p>
+            <p>
+              Source: CSA Z247, CCGA Best Practices and the APWA Uniform Color
+              Code.
+            </p>
+          </Prose>
+          <Heading className="mt-12 text-3xl text-ink sm:text-4xl">
             Utility locate colours at a glance
           </Heading>
           <Prose>
